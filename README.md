@@ -1,121 +1,85 @@
-# Saeed Ansari - Work Samples Portfolio  
+# Saeed Ansari - ICT Teacher Work Samples
 
-This is a personal portfolio webpage that highlights my teaching work, innovative projects, designs, and certifications. It showcases my expertise in education, curriculum design, and technology integration.
+This repository contains a simple GitHub Pages portfolio for Saeed Ansari, an ICT Teacher / Computer Teacher / Technology Educator.
 
-## Table of Contents  
-- [Project Overview](#project-overview)  
-- [Features](#features)  
-- [Technologies Used](#technologies-used)  
-- [Content Structure](#content-structure)  
-- [How to Run the Project](#how-to-run-the-project)  
-- [Future Updates](#future-updates)  
-- [Contact](#contact)  
+The site is used in resumes and job applications. It presents teaching resources, interactive revision activities, presentations, worksheets, school design samples, certifications, a resume PDF, and a blog link in a clean recruiter-friendly format.
 
----
+Live site:
+[https://abusaeedansari.github.io/worksamples/](https://abusaeedansari.github.io/worksamples/)
 
-## Project Overview  
-This webpage is designed to:  
-- Share **educational projects** like quizzes, presentations, and worksheets.  
-- Showcase my **skills** and achievements in teaching and curriculum design.  
-- Highlight **certifications** from globally recognized institutions.  
-- Reflect my creativity and commitment to **lifelong learning**.  
+## Purpose
 
----
+The portfolio is designed to show:
 
-## Features  
-- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.  
-- **Interactive Navigation:** Smooth scrolling and collapsible navigation bar.  
-- **Animated Fade-In Sections:** Sections animate as you scroll down.  
-- **Content Sections:** Organized into categories like Quizzes, Presentations, Designs, Certificates, and Worksheets.  
-- **Links to Projects:** Direct links to hosted interactive quizzes, presentations, and designs.  
-- **Certifications Showcase:** Displays certificates with external verification links.  
-- **Contact Section:** Email and phone details for collaboration opportunities.  
+- Classroom technology integration
+- ICT teaching resources
+- Student-friendly worksheets
+- Gamified revision activities
+- Presentations for young learners
+- Educational design and event materials
+- Interest in AI, automation, digital learning, and educational technology
 
----
+## Main Sections
 
-## Technologies Used  
-- **HTML5**: Structure and semantic markup.  
-- **CSS3**: Styling, animations, and responsive layout.  
-- **JavaScript**: Interactive navigation and dynamic dropdowns.  
-- **Google Fonts**: Space Mono and Open Sans for typography.  
+- Featured Work
+- Teaching Resources
+- Quizzes & Games
+- Presentations
+- Designs
+- Worksheets
+- Certifications
+- Blog
+- Resume
+- Contact
 
----
+## Project Structure
 
-## Content Structure  
-The website contains the following sections:  
+```text
+.
+├── index.html
+├── README.md
+├── Saeed Ansari - Resume.pdf
+├── img/
+│   ├── book.svg
+│   ├── design.svg
+│   ├── design2.svg
+│   ├── game.svg
+│   ├── presentation.svg
+│   ├── presentation2.svg
+│   ├── test.svg
+│   ├── worksheet.svg
+│   └── worksheet2.svg
+└── worksheets/
+    ├── Grade 3 Math Worksheet 11.pdf
+    └── Grade 3 Math Worksheet 12.pdf
+```
 
-1. **Hero Section**  
-   - Introduction to the webpage and purpose.  
+## How To Update Work Samples
 
-2. **Quizzes / Games**  
-   - Features interactive quizzes designed for educational purposes.  
-   - Includes links to live projects like *Time Teller Quiz* and *Dodging Tables*.  
+Project cards are managed in `index.html` inside the `projects` array. To add a new item:
 
-3. **Presentations**  
-   - Engaging and interactive presentations tailored for students.  
-   - Example topics: *Building Blocks of Computers* and *Introduction to Windows*.  
+1. Add a new object to the `projects` array.
+2. Add its `id` to the relevant group in `projectGroups`.
+3. Place any local PDF or image in an appropriate folder.
+4. Test the page locally before publishing.
 
-4. **Designs**  
-   - Creative educational designs such as event invitations and personalized cards.  
+## How To Run Locally
 
-5. **Certificates**  
-   - Displays certifications:  
-     - Future of Work – World Bank  
-     - Python for Everybody – University of Michigan  
-     - Introduction to Statistics – Stanford  
-     - Positive Psychiatry & Mental Health – University of Sydney  
-     - What is Data Science? – IBM  
-     - Food and Health – Stanford  
+The site is static and can be opened directly in a browser. For a closer GitHub Pages check, run:
 
-6. **Worksheets**  
-   - Worksheets that inspire critical thinking, such as *Division* and *Fractions* worksheets for Grade 3.  
+```bash
+python -m http.server 8000
+```
 
-7. **Resume**  
-   - Downloadable resume in PDF format.  
+Then open:
 
-8. **Readings**  
-   - Book summaries showcasing inspirations, including:  
-     - *Sapiens* by Yuval Noah Harari  
-     - *The Singularity is Nearer* by Ray Kurzweil  
-     - *Outlive* by Dr. Peter Attia  
+```text
+http://127.0.0.1:8000/
+```
 
-9. **Contact**  
-   - Email and phone contact details for collaboration.  
+## Contact
 
-10. **Portfolio Section**  
-    - Placeholder for an upcoming portfolio website.  
-
-11. **Footer Message**  
-    - Thank you note for exploring the work samples.  
-
----
-
-## How to Run the Project  
-1. Visit the live webpage here:  
-   [**Saeed Ansari - Work Samples**](https://abusaeedansari.github.io/worksamples/)  
-
-2. Alternatively, download or clone the repository:  
-   ```bash
-   git clone <repository-link>
-   cd <folder-name>
-   ```  
-3. Open the `index.html` file in your browser.  
-
----
-
-## Future Updates  
-- Add more interactive educational tools.  
-- Expand the portfolio section with additional projects.  
-- Enhance the design with dynamic elements and animations.  
-
----
-
-## Contact  
-**Saeed Ansari**  
-- **Email:** [hi.abusaeed@gmail.com](mailto:hi.abusaeed@gmail.com)  
-- **Phone:** [+91 8767242477](tel:+918767242477)  
-- **Portfolio (Under Construction):** [Visit Portfolio](https://abusaeedansari.github.io/portfolio/)  
-
----
-
-Thank you for exploring my work! If you have ideas, feedback, or collaboration opportunities, I’d love to hear from you.  
+Saeed Ansari  
+Email: [hi.abusaeed@gmail.com](mailto:hi.abusaeed@gmail.com)  
+Blog: [https://saeedansari.blog](https://saeedansari.blog)
+LinkedIn: [https://www.linkedin.com/in/hi-saeed/](https://www.linkedin.com/in/hi-saeed/)
