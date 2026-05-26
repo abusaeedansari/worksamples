@@ -2,7 +2,7 @@
 
 This repository contains a simple GitHub Pages portfolio for Saeed Ansari, an ICT Teacher / Computer Teacher / Technology Educator.
 
-The site is used in resumes and job applications. It presents teaching resources, interactive revision activities, presentations, worksheets, school design samples, certifications, a resume PDF, and a blog link in a clean recruiter-friendly format.
+The site is used in resumes and job applications. It presents teaching resources, interactive revision activities, presentations, worksheets, school design samples, certifications, a resume PDF, and a blog link in a clean professional format.
 
 Live site:
 [https://abusaeedansari.github.io/worksamples/](https://abusaeedansari.github.io/worksamples/)
