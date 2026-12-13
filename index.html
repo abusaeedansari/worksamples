@@ -1,1389 +1,162 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Work samples portfolio of Saeed Ansari, ICT Teacher / Computer Teacher / Technology Educator." />
-  <title>Saeed Ansari | ICT Teacher Work Samples</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
-  <link rel="icon" href="img/test.svg" type="image/svg+xml" />
-  <style>
-    :root {
-      --page: #fefaf2;
-      --surface: #fff8ed;
-      --surface-2: #fff1d9;
-      --brand: #ffd285;
-      --brand-strong: #ffbd59;
-      --accent: #d84f12;
-      --coral: #f6947b;
-      --teal: #4c91a3;
-      --sky: #8fd0e7;
-      --sage: #c8c0a8;
-      --ink: #2f2a25;
-      --muted: #62584e;
-      --line: #ead4b3;
-      --shadow: 0 14px 34px rgba(72, 48, 18, 0.08);
-      --radius: 8px;
-      --max: 1120px;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 82px;
-    }
-
-    body {
-      margin: 0;
-      background: var(--page);
-      color: var(--ink);
-      font-family: "Open Sans", Arial, sans-serif;
-      font-size: 16px;
-    }
-
-    body.menu-open {
-      overflow: hidden;
-    }
-
-    h1,
-    h2,
-    h3 {
-      margin: 0;
-      color: var(--ink);
-      font-family: "Space Mono", monospace;
-      letter-spacing: 0;
-      line-height: 1.18;
-    }
-
-    p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    a {
-      color: var(--accent);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .skip-link {
-      position: fixed;
-      top: -4rem;
-      left: 1rem;
-      z-index: 1001;
-      background: var(--ink);
-      color: #fff;
-      padding: 0.7rem 1rem;
-    }
-
-    .skip-link:focus {
-      top: 1rem;
-    }
-
-    .site-header {
-      position: fixed;
-      top: 0;
-      right: 0;
-      left: 0;
-      z-index: 1000;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 0.7rem clamp(1rem, 4vw, 2.5rem);
-      background: rgba(255, 210, 133, 0.97);
-      border-bottom: 1px solid rgba(80, 57, 25, 0.14);
-    }
-
-    .brand {
-      display: inline-flex;
-      flex-direction: column;
-      gap: 0.12rem;
-      color: var(--ink);
-      text-decoration: none;
-      min-width: 0;
-    }
-
-    .brand strong {
-      font-family: "Space Mono", monospace;
-      font-size: 1rem;
-      white-space: nowrap;
-    }
-
-    .brand span {
-      color: #4e4338;
-      font-size: 0.78rem;
-      font-weight: 700;
-      white-space: nowrap;
-    }
-
-    .nav-toggle {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex: 0 0 auto;
-      width: 42px;
-      height: 42px;
-      border: 1px solid rgba(80, 57, 25, 0.18);
-      border-radius: 7px;
-      background: #fffaf1;
-      color: var(--ink);
-      cursor: pointer;
-      font-size: 1.3rem;
-      line-height: 1;
-    }
-
-    .site-nav {
-      display: none;
-      position: absolute;
-      top: 64px;
-      right: 1rem;
-      width: min(320px, calc(100vw - 2rem));
-      max-height: calc(100vh - 80px);
-      overflow-y: auto;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .site-nav.is-open {
-      display: block;
-    }
-
-    .site-nav ul {
-      display: grid;
-      gap: 0;
-      margin: 0;
-      padding: 0.4rem;
-      list-style: none;
-    }
-
-    .site-nav a {
-      display: block;
-      padding: 0.72rem 0.82rem;
-      border-radius: 6px;
-      color: var(--ink);
-      font-size: 0.92rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover,
-    .site-nav a:focus {
-      background: #ffe9c4;
-      outline: none;
-    }
-
-    main {
-      padding-top: 64px;
-    }
-
-    .section {
-      padding: clamp(2.75rem, 6vw, 4.6rem) clamp(1rem, 4vw, 2rem);
-      border-top: 1px solid var(--line);
-    }
-
-    .section:first-child {
-      border-top: 0;
-    }
-
-    .section-inner {
-      max-width: var(--max);
-      margin: 0 auto;
-    }
-
-    .section-heading {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 0.8rem 2rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(1.35rem, 2.7vw, 1.9rem);
-    }
-
-    .section-intro {
-      max-width: 720px;
-    }
-
-    .eyebrow {
-      margin-bottom: 0.75rem;
-      color: #794a12;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0;
-      text-transform: uppercase;
-    }
-
-    .hero {
-      padding: clamp(2.4rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
-      background: linear-gradient(180deg, var(--surface) 0%, var(--page) 100%);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.4rem;
-      max-width: var(--max);
-      margin: 0 auto;
-    }
-
-    .hero h1 {
-      display: inline;
-      max-width: 720px;
-      background: linear-gradient(transparent 62%, rgba(246, 148, 123, 0.42) 62%);
-      font-size: clamp(2.3rem, 7vw, 4.1rem);
-    }
-
-    .hero-role {
-      max-width: 760px;
-      margin-top: 0.6rem;
-      color: var(--ink);
-      font-family: "Space Mono", monospace;
-      font-size: clamp(1.05rem, 2.8vw, 1.65rem);
-      line-height: 1.35;
-    }
-
-    .hero-copy {
-      max-width: 760px;
-      margin-top: 1rem;
-      font-size: 1.05rem;
-    }
-
-    .hero-actions,
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.72rem;
-      margin-top: 1.35rem;
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 43px;
-      padding: 0.72rem 1rem;
-      border: 1px solid rgba(80, 57, 25, 0.14);
-      border-radius: 7px;
-      background: var(--brand);
-      color: var(--ink);
-      font-family: "Space Mono", monospace;
-      font-size: 0.86rem;
-      text-align: center;
-      text-decoration: none;
-      transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-    }
-
-    .button:hover,
-    .button:focus {
-      background: var(--brand-strong);
-      box-shadow: 0 8px 18px rgba(86, 58, 21, 0.12);
-      outline: none;
-      text-decoration: none;
-      transform: translateY(-1px);
-    }
-
-    .button.secondary {
-      background: #fffaf1;
-    }
-
-    .button.secondary:hover,
-    .button.secondary:focus {
-      background: #fff0d2;
-    }
-
-    .profile-card {
-      display: grid;
-      gap: 1rem;
-      align-self: start;
-      padding: 1.2rem;
-      background: #fffaf1;
-      border: 1px solid var(--line);
-      border-top: 6px solid var(--teal);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .profile-card h2 {
-      color: var(--teal);
-      font-size: 1.08rem;
-    }
-
-    .profile-list {
-      display: grid;
-      gap: 0;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .profile-list li {
-      padding: 0.72rem 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 0.94rem;
-      line-height: 1.55;
-    }
-
-    .profile-list li:first-child {
-      padding-top: 0;
-      border-top: 0;
-    }
-
-    .profile-list strong {
-      display: block;
-      margin-bottom: 0.12rem;
-      color: var(--ink);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-    }
-
-    .activity-panel,
-    .proof-grid,
-    .card-grid,
-    .certificate-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .proof-card,
-    .sample-card,
-    .certificate-card,
-    .blog-panel,
-    .resume-panel,
-    .contact-panel {
-      background: #fffaf1;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      box-shadow: 0 5px 18px rgba(86, 58, 21, 0.055);
-    }
-
-    .proof-card {
-      padding: 1rem;
-    }
-
-    .proof-card strong {
-      display: block;
-      margin-bottom: 0.35rem;
-      color: var(--ink);
-    }
-
-    .proof-card p {
-      font-size: 0.93rem;
-    }
-
-    .activity-panel {
-      gap: 1.2rem;
-      padding: clamp(1rem, 3vw, 1.4rem);
-      box-shadow: var(--shadow);
-    }
-
-    .activity-copy {
-      display: grid;
-      align-content: start;
-      gap: 1rem;
-    }
-
-    .activity-copy h2 {
-      font-size: clamp(1.35rem, 3vw, 2rem);
-    }
-
-    .activity-label {
-      display: inline-flex;
-      width: fit-content;
-      padding: 0.35rem 0.65rem;
-      border-radius: 999px;
-      background: rgba(76, 145, 163, 0.14);
-      color: #2f7181;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-    }
-
-    .activity-points {
-      display: grid;
-      gap: 0.55rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .activity-points li {
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 0.5rem;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .activity-points li::before {
-      content: "";
-      width: 0.55rem;
-      height: 0.55rem;
-      margin-top: 0.5rem;
-      border-radius: 50%;
-      background: var(--coral);
-    }
-
-    .activity-frame-shell {
-      overflow: hidden;
-      min-height: 430px;
-      background: #f7fbfc;
-      border: 1px solid #c7dfe6;
-      border-radius: var(--radius);
-    }
-
-    .activity-frame-shell iframe {
-      display: block;
-      width: 100%;
-      height: 430px;
-      border: 0;
-      background: #fff;
-    }
-
-    .activity-note {
-      padding: 0.7rem 0.85rem;
-      background: #e9f6f9;
-      border-top: 1px solid #c7dfe6;
-      color: #315d68;
-      font-size: 0.86rem;
-      line-height: 1.55;
-    }
-
-    .compact-list {
-      display: grid;
-      gap: 0.55rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .compact-list li {
-      padding: 0.72rem 0;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .compact-list li:first-child {
-      border-top: 0;
-    }
-
-    .proof-card {
-      border-top: 5px solid var(--brand-strong);
-    }
-
-    .proof-card:nth-child(2),
-    .proof-card:nth-child(6) {
-      border-top-color: var(--teal);
-    }
-
-    .proof-card:nth-child(3),
-    .proof-card:nth-child(7) {
-      border-top-color: var(--coral);
-    }
-
-    .proof-card:nth-child(4),
-    .proof-card:nth-child(8) {
-      border-top-color: var(--sage);
-    }
-
-    .category-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.25rem;
-    }
-
-    .category-nav a {
-      display: inline-flex;
-      align-items: center;
-      min-height: 36px;
-      padding: 0.45rem 0.72rem;
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      background: #fffaf1;
-      color: var(--ink);
-      font-size: 0.84rem;
-      text-decoration: none;
-    }
-
-    .category-nav a:hover,
-    .category-nav a:focus {
-      border-color: #dba45e;
-      background: var(--surface-2);
-      outline: none;
-    }
-
-    .category-block,
-    .sample-group {
-      margin-top: 2.2rem;
-    }
-
-    .category-block:first-of-type,
-    .sample-group:first-of-type {
-      margin-top: 0;
-    }
-
-    .sample-group {
-      overflow: hidden;
-      background: rgba(255, 250, 241, 0.68);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-    }
-
-    .sample-group summary {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1rem 1.1rem;
-      color: var(--ink);
-      cursor: pointer;
-      font-family: "Space Mono", monospace;
-      font-size: 1rem;
-      list-style: none;
-    }
-
-    .sample-group summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .sample-group summary::after {
-      content: "+";
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex: 0 0 auto;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--surface-2);
-      color: var(--ink);
-    }
-
-    .sample-group[open] summary::after {
-      content: "-";
-      background: var(--teal);
-      color: #fff;
-    }
-
-    .sample-group summary span {
-      margin-left: auto;
-      color: var(--muted);
-      font-family: "Open Sans", Arial, sans-serif;
-      font-size: 0.84rem;
-      font-weight: 700;
-      line-height: 1.4;
-      text-align: right;
-    }
-
-    .sample-group-body {
-      padding: 0 1rem 1rem;
-    }
-
-    .category-title {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 1rem;
-      padding-bottom: 0.55rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .category-title h3 {
-      font-size: 1.1rem;
-    }
-
-    .category-title span {
-      color: var(--muted);
-      font-size: 0.86rem;
-      font-weight: 700;
-    }
-
-    .sample-card {
-      display: flex;
-      flex-direction: column;
-      min-height: 100%;
-      padding: 1.05rem;
-      border-top: 5px solid var(--brand-strong);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-    }
-
-    .sample-card:nth-child(2) {
-      border-top-color: var(--teal);
-    }
-
-    .sample-card:nth-child(3) {
-      border-top-color: var(--coral);
-    }
-
-    .sample-card:nth-child(4) {
-      border-top-color: var(--sage);
-    }
-
-    .sample-card:hover {
-      border-color: #dfb06d;
-      box-shadow: var(--shadow);
-      transform: translateY(-2px);
-    }
-
-    .sample-top {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.75rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .sample-icon {
-      flex: 0 0 auto;
-      width: 42px;
-      height: 42px;
-      padding: 0.52rem;
-      background: var(--surface-2);
-      border-radius: 7px;
-    }
-
-    .sample-icon img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .tag {
-      margin-bottom: 0.18rem;
-      color: #794a12;
-      font-size: 0.75rem;
-      font-weight: 800;
-      line-height: 1.4;
-      text-transform: uppercase;
-    }
-
-    .sample-card h3 {
-      font-size: 1rem;
-    }
-
-    .sample-card p {
-      font-size: 0.93rem;
-    }
-
-    .sample-meta {
-      display: grid;
-      gap: 0.5rem;
-      margin-top: 0.9rem;
-    }
-
-    .sample-meta div {
-      color: var(--muted);
-      font-size: 0.86rem;
-      line-height: 1.55;
-    }
-
-    .sample-meta strong {
-      display: block;
-      color: var(--ink);
-      font-size: 0.73rem;
-      text-transform: uppercase;
-    }
-
-    .sample-footer {
-      margin-top: auto;
-      padding-top: 1rem;
-    }
-
-    .blog-panel,
-    .resume-panel,
-    .contact-panel {
-      display: grid;
-      gap: 1rem;
-      padding: clamp(1.2rem, 3vw, 1.65rem);
-    }
-
-    .blog-panel {
-      background: var(--surface);
-    }
-
-    .certificate-card {
-      display: block;
-      padding: 1rem;
-      color: var(--ink);
-      text-decoration: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
-    }
-
-    .certificate-card:hover,
-    .certificate-card:focus {
-      border-color: #dfb06d;
-      box-shadow: var(--shadow);
-      outline: none;
-      text-decoration: none;
-      transform: translateY(-2px);
-    }
-
-    .certificate-card strong {
-      display: block;
-      margin-bottom: 0.3rem;
-      font-size: 0.95rem;
-    }
-
-    .certificate-card span {
-      display: block;
-      color: var(--muted);
-      font-size: 0.84rem;
-      line-height: 1.5;
-    }
-
-    .two-column {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-    }
-
-    .contact-details {
-      display: grid;
-      gap: 0.48rem;
-    }
-
-    .contact-details p {
-      color: var(--ink);
-    }
-
-    .footer {
-      padding: 1.35rem clamp(1rem, 4vw, 2rem);
-      background: #ffe5b4;
-      border-top: 1px solid var(--line);
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.5rem 1rem;
-      max-width: var(--max);
-      margin: 0 auto;
-    }
-
-    .footer p {
-      font-size: 0.92rem;
-    }
-
-    @media (min-width: 700px) {
-      .section-heading {
-        grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
-        align-items: end;
-      }
-
-      .certificate-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .card-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .two-column {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (min-width: 980px) {
-      .nav-toggle {
-        display: none;
-      }
-
-      .site-nav {
-        display: block;
-        position: static;
-        width: auto;
-        max-height: none;
-        overflow: visible;
-        background: transparent;
-        border: 0;
-        box-shadow: none;
-      }
-
-      .site-nav ul {
-        display: flex;
-        align-items: center;
-        justify-content: flex-end;
-        flex-wrap: wrap;
-        gap: 0.1rem;
-        padding: 0;
-      }
-
-      .site-nav a {
-        padding: 0.52rem 0.58rem;
-        font-size: 0.82rem;
-      }
-
-      .hero-grid {
-        grid-template-columns: minmax(0, 1.55fr) minmax(290px, 0.45fr);
-        align-items: end;
-      }
-
-      .activity-panel {
-        grid-template-columns: minmax(300px, 0.88fr) minmax(0, 1.12fr);
-      }
-
-      .proof-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
-
-      .card-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 520px) {
-      .site-header {
-        padding-right: 0.85rem;
-        padding-left: 0.85rem;
-      }
-
-      .brand strong {
-        font-size: 0.9rem;
-      }
-
-      .brand span {
-        font-size: 0.7rem;
-      }
-
-      .hero {
-        padding-top: 2rem;
-      }
-
-      .hero h1 {
-        font-size: 2.15rem;
-      }
-
-      .hero-role {
-        font-size: 1.06rem;
-      }
-
-      .hero-actions .button,
-      .button-row .button {
-        width: 100%;
-      }
-
-      .category-title {
-        display: block;
-      }
-
-      .category-title span {
-        display: block;
-        margin-top: 0.2rem;
-      }
-
-      .sample-group summary {
-        align-items: flex-start;
-      }
-
-      .sample-group summary span {
-        display: none;
-      }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Work samples from Abu Saeed Ansari, a computer science and ICT teacher. Explore HWFlow, classroom activities and school operations projects.">
+  <meta name="theme-color" content="#f8faf9">
+  <meta property="og:title" content="Abu Saeed Ansari | ICT Teaching &amp; Educational Technology">
+  <meta property="og:description" content="Explore HWFlow, classroom resources and school leadership work by Abu Saeed Ansari.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abusaeedansari.github.io/worksamples/">
+  <link rel="canonical" href="https://abusaeedansari.github.io/worksamples/">
+  <link rel="stylesheet" href="assets/portfolio.css?v=20261213">
+  <script src="assets/quiz.js?v=20261213" defer></script>
+  <title>Abu Saeed Ansari | ICT Teaching &amp; Educational Technology</title>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Saeed Ansari work samples home">
-      <strong>Saeed Ansari</strong>
-      <span>ICT Teacher Work Samples</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-nav">&#9776;</button>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <ul>
-        <li><a href="#activity-preview">Try Activity</a></li>
-        <li><a href="#featured">Featured</a></li>
-        <li><a href="#samples">Work Samples</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="wrap header-row">
+      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SA</span> Saeed Ansari</a>
+      <nav aria-label="Main navigation">
+        <a href="#featured">Projects</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#samples">Resources</a>
+        <a class="nav-resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
-
   <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-grid">
+    <section class="hero wrap" aria-labelledby="intro">
+      <div>
+        <p class="kicker">Teaching portfolio</p>
+        <h1 id="intro">Abu Saeed Ansari</h1>
+        <p class="role">Computer Science &amp; ICT Teacher</p>
+        <p class="intro">I teach computing at Podar International School and build tools for work I do every week, from creating quizzes and finding learning gaps to planning school exams.</p>
+        <div class="actions">
+          <a class="button primary" href="#featured">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button" href="Saeed%20Ansari%20-%20Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <aside class="profile" aria-label="Profile">
+        <p class="kicker">Current school</p>
+        <p><strong>Podar International School</strong><br>Bhiwandi, Maharashtra, India</p>
+        <p class="profile-credentials">B.Ed. · B.Sc. Computer Science</p>
+      </aside>
+    </section>
+
+    <section class="section wrap" id="featured" aria-labelledby="hwflow">
+      <p class="kicker ruled">Featured project</p>
+      <div class="feature">
+        <div class="feature-copy">
+          <h2 id="hwflow">Homework Flow <span class="aka">(HWFlow)</span></h2>
+          <p class="feature-intro">One quiz for homework, classroom practice and live challenges.</p>
+          <p>I built HWFlow so students can see why an answer is wrong and where to review it. Teachers can see which questions the class struggled with and decide what to reteach.</p>
+          <dl class="metrics">
+            <div><dt>Quizzes created</dt><dd>270</dd></div>
+            <div><dt>Total submissions</dt><dd>3,242</dd></div>
+            <div><dt>Live challenge submissions</dt><dd>1,475</dd></div>
+          </dl>
+          <p class="note">HWFlow dashboard, 10 Dec 2026. The total counts submissions across all three modes.</p>
+          <details class="build">
+            <summary>How I built HWFlow</summary>
+            <p>A teacher’s prompt and a textbook chapter in Markdown guide the workflow. One AI agent drafts questions and another checks the answer key against the source before the quiz is published. The app supports image questions and answer choices, automated scoring and a teacher dashboard.</p>
+            <p class="note">TypeScript · Next.js · Cloudflare Workers</p>
+          </details>
+          <a class="text-link" href="https://hwflow-rho.vercel.app/">Open the live platform <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <section class="demo" aria-labelledby="quiz-title">
+          <div class="demo-heading">
+            <span>HWFlow · Sample quiz</span>
+            <span>Grade 7 ICT</span>
+          </div>
+          <div class="demo-body">
+            <h3 id="quiz-title">Working with spreadsheets</h3>
+            <p>Which action shows only rows where the club is <strong>Art</strong>?</p>
+            <form id="sample-quiz" hidden>
+              <fieldset>
+                <legend class="visually-hidden">Choose one answer</legend>
+                <label><input type="radio" name="answer" value="sort" required> Sort the table by Club</label>
+                <label><input type="radio" name="answer" value="filter"> Filter Club to show Art</label>
+                <label><input type="radio" name="answer" value="hide"> Hide the Club column</label>
+              </fieldset>
+              <button class="button primary" type="submit">Check answer</button>
+              <p id="quiz-feedback" role="status" class="feedback" hidden></p>
+            </form>
+            <noscript><p>Filter the Club column to show Art. Sorting changes row order, while filtering controls which rows you see.</p></noscript>
+            <details class="source-note" id="revision-note">
+              <summary>Read the sample revision note</summary>
+              <p>Sorting changes the order of rows. Filtering shows rows that match a condition. Filtering for Art keeps the rows for Members 1 and 3 visible.</p>
+              <table>
+                <caption>Example data</caption>
+                <thead><tr><th scope="col">Member</th><th scope="col">Club</th></tr></thead>
+                <tbody><tr><td>Member 1</td><td>Art</td></tr><tr><td>Member 2</td><td>Music</td></tr><tr><td>Member 3</td><td>Art</td></tr></tbody>
+              </table>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section wrap" id="samples" aria-labelledby="samples-title">
+      <p class="kicker ruled">Selected work</p>
+      <h2 id="samples-title">From the classroom</h2>
+      <div class="sample-grid">
+        <article><p class="kicker">Interactive ICT lesson</p><h3>Save It So You Can Find It</h3><p>A short activity on naming files and choosing folders. Includes feedback and a teacher guide.</p><a class="text-link" href="file-organisation.html">Try the lesson →</a></article>
+        <article><p class="kicker">School operations</p><h3>Seating Planner</h3><p>A web tool to generate seating plans for exams and regular lessons.</p><a class="text-link" href="https://seat-five.vercel.app/">Open the planner ↗</a></article>
+        <article id="presentations"><p class="kicker">ICT lesson</p><h3>Building Blocks of Computers</h3><p>Visual slides introduce young learners to computer hardware and software.</p><a class="text-link" href="https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view">View the presentation ↗</a></article>
+      </div>
+      <details class="archive">
+        <summary>More classroom resources</summary>
+        <ul class="resource-list">
+          <li><a href="https://www.canva.com/design/DAGJnIRDdPE/E9mLCV8bDcYhUBmmENGrXA/view">Introduction to Windows</a></li>
+          <li><a href="worksheets/Grade%203%20Math%20Worksheet%2011.pdf">Division worksheet (PDF)</a></li>
+          <li><a href="worksheets/Grade%203%20Math%20Worksheet%2012.pdf">Fractions worksheet (PDF)</a></li>
+          <li id="activity-preview"><a href="https://abusaeedansari.github.io/time4/">Set the Time · Grade 3</a></li>
+          <li><a href="https://abusaeedansari.github.io/multiplication/">Multiplication practice</a></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="section wrap" id="teaching" aria-labelledby="teaching-title">
+      <p class="kicker ruled">Experience</p>
+      <div class="experience">
         <div>
-          <p class="eyebrow">Work samples portfolio</p>
-          <h1>Saeed Ansari</h1>
-          <p class="hero-role">ICT Teacher / Computer Teacher / Technology Educator</p>
-          <p class="hero-copy">B.Sc Computer Science | B.Ed | 3 years of teaching experience. This portfolio gives a clear view of my classroom resources, ICT presentations, worksheets, interactive revision activities, and educational design work.</p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button" href="#featured">View Work Samples</a>
-            <a class="button secondary" href="https://saeedansari.blog" target="_blank" rel="noopener noreferrer">Visit Blog</a>
-            <a class="button secondary" href="https://www.linkedin.com/in/hi-saeed/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a class="button secondary" href="#contact">Contact Me</a>
-          </div>
+          <h2 id="teaching-title">Teaching &amp; school leadership</h2>
+          <p class="school">Podar International School</p>
+          <p class="note">Bhiwandi · April 2024–Present</p>
         </div>
-        <aside class="profile-card" aria-label="Candidate summary">
-          <h2>Quick Summary</h2>
-          <ul class="profile-list">
-            <li><strong>Teaching Focus</strong>ICT, computer basics, digital literacy, classroom technology</li>
-            <li><strong>Experience</strong>3 years of teaching experience</li>
-            <li><strong>Education</strong>B.Sc Computer Science | B.Ed</li>
-            <li><strong>Professional Interest</strong>AI, automation, digital learning, and educational technology</li>
-          </ul>
-        </aside>
+        <dl class="roles">
+          <div><dt>Computer Teacher</dt><dd>Teach Computer Studies across Grades 3–10, including CBSE Information Technology (402) in Grades 9–10.</dd></div>
+          <div><dt>Exam Department Lead <span>2026–27</span></dt><dd>Managed exam schedules, seating, invigilation assignments and student accommodations across Grades 3–10.</dd></div>
+          <div><dt>Event Coordinator <span>2025–26</span></dt><dd>Led Annual Day planning, rehearsal schedules, venue logistics and parent communication.</dd></div>
+        </dl>
       </div>
+      <details class="archive" id="certifications">
+        <summary>Education &amp; professional development</summary>
+        <p>B.Ed. and B.Sc. in Computer Science, University of Mumbai. Completed 30 hours of CBSE training in experiential learning, skill education and gender sensitivity in academic year 2026–27.</p>
+        <ul class="resource-list">
+          <li><a href="https://coursera.org/share/5e004f59d45b800b24547eb103b06984">Python for Everybody · University of Michigan</a></li>
+          <li><a href="https://coursera.org/share/08b8e6e241e00645b51b92e31bcd01fa">Introduction to Statistics · Stanford University</a></li>
+          <li><a href="https://coursera.org/share/bf07d3dd6446ad2c7f14a9e625468fa2">What Is Data Science? · IBM</a></li>
+        </ul>
+      </details>
     </section>
 
-    <section class="section" id="activity-preview">
-      <div class="section-inner">
-        <div class="activity-panel">
-          <div class="activity-copy">
-            <span class="activity-label">Interactive sample</span>
-            <h2>Grade 3 Time Practice</h2>
-            <p>This small activity shows how I use simple web tools to make revision more active. Students can practise time concepts such as half past, quarter past, and quarter to in a focused, visual way.</p>
-            <ul class="activity-points">
-              <li>Students set the clock themselves, so the activity supports learning by doing.</li>
-              <li>Useful for quick classroom revision, lab practice, or independent practice.</li>
-              <li>Keeps the interaction simple while helping learners connect time language with clock movement.</li>
-            </ul>
-            <div class="button-row">
-              <a class="button" href="https://abusaeedansari.github.io/time4/" target="_blank" rel="noopener noreferrer">Open Full Activity</a>
-              <a class="button secondary" href="#featured">See More Samples</a>
-            </div>
-          </div>
-          <div class="activity-frame-shell">
-            <iframe src="https://abusaeedansari.github.io/time4/" title="Grade 3 set-the-time activity preview" loading="lazy"></iframe>
-            <div class="activity-note">Preview window. Open the full activity for the best experience.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="portfolio-shows">
-      <div class="section-inner">
-        <details class="sample-group">
-          <summary>What This Portfolio Includes <span>Open for a quick overview</span></summary>
-          <div class="sample-group-body">
-            <ul class="compact-list">
-              <li>ICT lessons and presentations for young learners.</li>
-              <li>Interactive revision activities and classroom games.</li>
-              <li>Worksheets, classroom resources, and visual learning materials.</li>
-              <li>Teacher tools for routines, display, seating, scoring, and practice.</li>
-              <li>Educational design samples for school events and student appreciation.</li>
-            </ul>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section class="section" id="featured">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2>Featured Work</h2>
-          <p class="section-intro">A short selection of the strongest examples for a first review.</p>
-        </div>
-        <div class="card-grid" data-project-list="featured"></div>
-      </div>
-    </section>
-
-    <section class="section" id="samples">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2>Work Samples</h2>
-          <p class="section-intro">Browse by type of classroom or school resource.</p>
-        </div>
-        <div class="category-nav" aria-label="Work sample categories">
-          <a href="#teaching-resources">Teaching Resources</a>
-          <a href="#quizzes-games">Quizzes &amp; Games</a>
-          <a href="#presentations">Presentations</a>
-          <a href="#designs">Designs</a>
-          <a href="#worksheets">Worksheets</a>
-        </div>
-
-        <details class="sample-group" id="teaching-resources" open>
-          <summary>Teaching Resources <span>Lessons, practice, and revision</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="teaching"></div>
-          </div>
-        </details>
-
-        <details class="sample-group" id="quizzes-games">
-          <summary>Quizzes &amp; Games <span>Interactive revision</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="quizzes"></div>
-          </div>
-        </details>
-
-        <details class="sample-group" id="presentations">
-          <summary>Presentations <span>ICT lessons for young learners</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="presentations"></div>
-          </div>
-        </details>
-
-        <details class="sample-group" id="designs">
-          <summary>Designs <span>School communication and student appreciation</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="designs"></div>
-          </div>
-        </details>
-
-        <details class="sample-group" id="worksheets">
-          <summary>Worksheets <span>Printable classroom practice</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="worksheets"></div>
-          </div>
-        </details>
-
-        <details class="sample-group" id="more-tools">
-          <summary>More Classroom Tools <span>Selected applications from GitHub</span></summary>
-          <div class="sample-group-body">
-            <div class="card-grid" data-project-list="tools"></div>
-          </div>
-        </details>
-      </div>
-    </section>
-
-    <section class="section" id="certifications">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2>Certifications</h2>
-          <p class="section-intro">Selected certifications that support my teaching, technical knowledge, and professional development.</p>
-        </div>
-        <div class="certificate-grid" id="certificate-list"></div>
-      </div>
-    </section>
-
-    <section class="section" id="blog">
-      <div class="section-inner">
-        <div class="blog-panel">
-          <div>
-            <p class="eyebrow">Blog</p>
-            <h2>Personal Learning Journal</h2>
-          </div>
-          <p>A personal learning journal where I write about teaching, technology, AI, learning, discipline, and the future of education.</p>
-          <div class="button-row">
-            <a class="button" href="https://saeedansari.blog" target="_blank" rel="noopener noreferrer">Visit Blog</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="resume">
-      <div class="section-inner two-column">
-        <div class="resume-panel">
-          <div>
-            <p class="eyebrow">Resume</p>
-            <h2>Resume PDF</h2>
-          </div>
-          <p>My resume includes my education, teaching experience, certifications, and relevant ICT / Computer Teacher skills.</p>
-          <div class="button-row">
-            <a class="button" href="Saeed Ansari - Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
-          </div>
-        </div>
-        <div class="contact-panel" id="contact">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Contact Me</h2>
-          </div>
-          <p>I am open to ICT Teacher, Computer Teacher, and Technology Educator roles, especially in schools that value practical digital learning.</p>
-          <div class="contact-details">
-            <p>Email: <a href="mailto:hi.abusaeed@gmail.com">hi.abusaeed@gmail.com</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/hi-saeed/" target="_blank" rel="noopener noreferrer">linkedin.com/in/hi-saeed</a></p>
-            <p>Phone: <a href="tel:+918767242477">+91 8767242477</a></p>
-          </div>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div><p class="kicker">Contact</p><h2 id="contact-title">Let’s talk.</h2><p>Open to opportunities in ICT teaching and educational technology.</p></div>
+        <div class="contact-links">
+          <a href="mailto:hi.abusaeed@gmail.com">hi.abusaeed@gmail.com</a>
+          <a href="https://www.linkedin.com/in/hi-saeed/">LinkedIn ↗</a>
+          <a id="blog" href="https://saeedansari.blog/">Personal blog ↗</a>
+          <a id="resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé (PDF) ↗</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="footer-inner">
-      <p>&copy; <span id="year"></span> Saeed Ansari. Work samples for teaching and educational technology roles.</p>
-      <a href="#top">Back to top</a>
-    </div>
-  </footer>
-
-  <script>
-    const projects = [
-      {
-        id: "time-teller",
-        title: "Set the Time Activity",
-        category: "Interactive Time Practice",
-        icon: "img/test.svg",
-        description: "Students set the clock themselves and learn time through hands-on practice.",
-        learners: "Grade 3",
-        skills: "Learning by doing, interactive practice, JavaScript activity design",
-        url: "https://abusaeedansari.github.io/time4/",
-        cta: "Try Activity"
-      },
-      {
-        id: "dodging-tables",
-        title: "Dodging Tables",
-        category: "Game / Multiplication Practice",
-        icon: "img/game.svg",
-        description: "A fast classroom activity for multiplication table recall.",
-        learners: "Primary learners",
-        skills: "Gamified revision, JavaScript interaction, classroom participation",
-        url: "https://abusaeedansari.github.io/multiplication/",
-        cta: "Try Game"
-      },
-      {
-        id: "building-blocks-computers",
-        title: "Building Blocks of Computers",
-        category: "ICT Presentation",
-        icon: "img/presentation.svg",
-        description: "A beginner lesson introducing hardware, software, and their differences.",
-        learners: "Grade 1",
-        skills: "ICT explanation, slide design, young learner communication",
-        url: "https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view?utm_content=DAGZFfzREI4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=he389d8b3ec",
-        cta: "View Presentation"
-      },
-      {
-        id: "introduction-windows",
-        title: "Introduction to Windows",
-        category: "ICT Presentation",
-        icon: "img/presentation2.svg",
-        description: "A visual introduction to icons, taskbar, applications, and browsing.",
-        learners: "Grade 2",
-        skills: "Digital literacy instruction, visual sequencing, classroom explanation",
-        url: "https://www.canva.com/design/DAGJnIRDdPE/E9mLCV8bDcYhUBmmENGrXA/view?utm_content=DAGJnIRDdPE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h3d3ed24281",
-        cta: "View Presentation"
-      },
-      {
-        id: "event-invitations",
-        title: "Event Invitations",
-        category: "School Design",
-        icon: "img/design.svg",
-        description: "Invitations for school events such as Independence Day, Sports Day, and workshops.",
-        learners: "School community",
-        skills: "Figma prototyping, visual hierarchy, event communication",
-        url: "https://www.figma.com/proto/5Nm2deC3dEdNym6ppuvq0C/Shared-Designs-1?node-id=1-2&t=gExVMYb8GrwvTd6p-1",
-        cta: "View Designs"
-      },
-      {
-        id: "childrens-day-cards",
-        title: "Children's Day Cards",
-        category: "Student Appreciation Design",
-        icon: "img/design2.svg",
-        description: "Personalized cards prepared for student appreciation and classroom celebration.",
-        learners: "Primary and middle school students",
-        skills: "Student-centred design, personalization, Figma layout",
-        url: "https://www.figma.com/proto/48z2Cr25UOhc2rxOmgjRXd/Shared-Designs-2?node-id=2002-854&t=gExVMYb8GrwvTd6p-1",
-        cta: "View Cards"
-      },
-      {
-        id: "division-worksheet",
-        title: "Division Worksheet",
-        category: "Math Worksheet",
-        icon: "img/worksheet.svg",
-        description: "Story sums, visual grouping tasks, and division practice in printable format.",
-        learners: "Grade 3",
-        skills: "Worksheet design, visual problem solving, printable classroom resource",
-        url: "worksheets/Grade 3 Math Worksheet 11.pdf",
-        cta: "View Worksheet"
-      },
-      {
-        id: "fractions-worksheet",
-        title: "Fractions Worksheet",
-        category: "Math Worksheet",
-        icon: "img/worksheet2.svg",
-        description: "Visual tasks, word problems, and real-life examples for fractions practice.",
-        learners: "Grade 3",
-        skills: "Concept practice, visual learning, assessment support",
-        url: "worksheets/Grade 3 Math Worksheet 12.pdf",
-        cta: "View Worksheet"
-      },
-      {
-        id: "seat-app",
-        title: "Seating Arrangement App",
-        category: "Teacher Utility",
-        icon: "img/design.svg",
-        description: "A classroom and exam seating arrangement app created to support teacher planning.",
-        learners: "Teachers and coordinators",
-        skills: "TypeScript, planning workflow, school operations support",
-        url: "https://seat-five.vercel.app",
-        cta: "Open App"
-      },
-      {
-        id: "softboard",
-        title: "Softboard",
-        category: "Classroom Display Tool",
-        icon: "img/presentation.svg",
-        description: "A simple digital board-style tool for classroom display and activity support.",
-        learners: "Teachers and students",
-        skills: "HTML interface design, classroom utility, digital display",
-        url: "https://abusaeedansari.github.io/softboard/",
-        cta: "Open Tool"
-      },
-      {
-        id: "write2",
-        title: "Writing Practice Tool",
-        category: "Language Practice",
-        icon: "img/worksheet.svg",
-        description: "A web-based writing practice sample for focused student work.",
-        learners: "Primary and middle school learners",
-        skills: "Practice design, simple web interaction, learner support",
-        url: "https://abusaeedansari.github.io/write2/",
-        cta: "Open Tool"
-      },
-      {
-        id: "speedread",
-        title: "Speed Reading Practice",
-        category: "Reading Tool",
-        icon: "img/book.svg",
-        description: "A reading practice tool that supports fluency and attention.",
-        learners: "Students practising reading fluency",
-        skills: "Practice flow, timing, learner engagement",
-        url: "https://abusaeedansari.github.io/speedread/",
-        cta: "Open Tool"
-      },
-      {
-        id: "scoreboard",
-        title: "Scoreboard",
-        category: "Classroom Management",
-        icon: "img/game.svg",
-        description: "A simple score display tool for classroom activities and group tasks.",
-        learners: "Teachers and student groups",
-        skills: "Classroom gamification, interface design, activity management",
-        url: "https://abusaeedansari.github.io/scoreboard/",
-        cta: "Open Tool"
-      }
-    ];
-
-    const projectGroups = {
-      featured: ["building-blocks-computers", "time-teller", "division-worksheet"],
-      teaching: ["building-blocks-computers", "introduction-windows", "division-worksheet", "fractions-worksheet"],
-      quizzes: ["time-teller", "dodging-tables"],
-      presentations: ["building-blocks-computers", "introduction-windows"],
-      designs: ["event-invitations", "childrens-day-cards"],
-      worksheets: ["division-worksheet", "fractions-worksheet"],
-      tools: ["seat-app", "softboard", "write2", "speedread", "scoreboard"]
-    };
-
-    const certificates = [
-      {
-        title: "Future of Work",
-        provider: "World Bank via edX",
-        url: "https://courses.edx.org/certificates/d2d2bf063f1c41a789850b76d3caef01?_gl=1*rsk41d*_gcl_au*NDQ5NzMyOS4xNzM0MjI5OTg3*_ga*MTU2MDgxMTAxNy4xNzM0MjI5OTM5*_ga_D3KS4KMDT0*MTczNDI2NzE5MS4yLjEuMTczNDI2ODI0MS41OC4wLjA."
-      },
-      {
-        title: "Python for Everybody",
-        provider: "University of Michigan via Coursera",
-        url: "https://coursera.org/share/5e004f59d45b800b24547eb103b06984"
-      },
-      {
-        title: "Introduction to Statistics",
-        provider: "Stanford University via Coursera",
-        url: "https://coursera.org/share/08b8e6e241e00645b51b92e31bcd01fa"
-      },
-      {
-        title: "Positive Psychiatry and Mental Health",
-        provider: "University of Sydney via Coursera",
-        url: "https://coursera.org/share/6e4efa7a95cd8007ff0e5c4f7b71785a"
-      },
-      {
-        title: "What is Data Science?",
-        provider: "IBM via Coursera",
-        url: "https://coursera.org/share/bf07d3dd6446ad2c7f14a9e625468fa2"
-      },
-      {
-        title: "Food and Health",
-        provider: "Stanford University via Coursera",
-        url: "https://coursera.org/share/70afd195d07eef60bff6dc6437bc4477"
-      }
-    ];
-
-    const projectById = Object.fromEntries(projects.map((project) => [project.id, project]));
-    const linkAttributes = 'target="_blank" rel="noopener noreferrer"';
-
-    function cardTemplate(project) {
-      return `
-        <article class="sample-card">
-          <div class="sample-top">
-            <div class="sample-icon"><img src="${project.icon}" alt="" loading="lazy" /></div>
-            <div>
-              <p class="tag">${project.category}</p>
-              <h3>${project.title}</h3>
-            </div>
-          </div>
-          <p>${project.description}</p>
-          <div class="sample-meta">
-            <div><strong>Intended learners</strong>${project.learners}</div>
-            <div><strong>Skills demonstrated</strong>${project.skills}</div>
-          </div>
-          <div class="sample-footer">
-            <a class="button secondary" href="${project.url}" ${linkAttributes}>${project.cta}</a>
-          </div>
-        </article>
-      `;
-    }
-
-    function renderProjects() {
-      document.querySelectorAll("[data-project-list]").forEach((container) => {
-        const groupName = container.dataset.projectList;
-        container.innerHTML = projectGroups[groupName]
-          .map((id) => cardTemplate(projectById[id]))
-          .join("");
-      });
-    }
-
-    function renderCertificates() {
-      document.getElementById("certificate-list").innerHTML = certificates.map((certificate) => `
-        <a class="certificate-card" href="${certificate.url}" ${linkAttributes}>
-          <strong>${certificate.title}</strong>
-          <span>${certificate.provider}</span>
-        </a>
-      `).join("");
-    }
-
-    function setupNavigation() {
-      const toggle = document.querySelector(".nav-toggle");
-      const nav = document.getElementById("site-nav");
-      const links = nav.querySelectorAll("a");
-
-      function setMenu(open) {
-        nav.classList.toggle("is-open", open);
-        document.body.classList.toggle("menu-open", open);
-        toggle.setAttribute("aria-expanded", String(open));
-        toggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
-      }
-
-      toggle.addEventListener("click", () => setMenu(!nav.classList.contains("is-open")));
-      links.forEach((link) => link.addEventListener("click", () => setMenu(false)));
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape") {
-          setMenu(false);
-        }
-      });
-      document.addEventListener("click", (event) => {
-        if (!nav.contains(event.target) && !toggle.contains(event.target)) {
-          setMenu(false);
-        }
-      });
-    }
-
-    document.addEventListener("DOMContentLoaded", () => {
-      renderProjects();
-      renderCertificates();
-      setupNavigation();
-      document.getElementById("year").textContent = new Date().getFullYear();
-    });
-  </script>
+  <footer class="wrap footer"><span>Abu Saeed Ansari</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

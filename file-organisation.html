@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Save it so you can find it | ICT work sample</title>
+<style>
+  :root {
+    font-family: system-ui, -apple-system, sans-serif;
+    color: #142e45;
+    background: #f8faf9;
+    line-height: 1.55;
+    --teal: #006b68;
+    --quiet: #465d56;
+    --line: #9cb2a9;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; }
+  a { color: var(--teal); text-underline-offset: 0.18em; }
+  :focus-visible { outline: 3px solid #7b4300; outline-offset: 4px; }
+  .skip {
+    position: absolute; left: 1rem; top: 1rem;
+    padding: 0.65rem 0.85rem; background: white;
+    transform: translateY(calc(-100% - 2rem));
+    z-index: 2;
+  }
+  .skip:focus { transform: none; }
+  .wrap { width: min(100% - 2rem, 50rem); margin-inline: auto; }
+  header {
+    padding: clamp(2rem, 5vw, 4rem) 0 clamp(1.6rem, 3vw, 2.5rem);
+    background: #142e45;
+    color: white;
+  }
+  header p { max-width: 38rem; margin: 0.6rem 0 0; color: #e0ede6; }
+  h1, h2, h3, p { overflow-wrap: anywhere; }
+  header a { color: #bdede8; display: inline-block; margin-bottom: .8rem; }
+  h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.05rem, 5vw, 3.25rem);
+    line-height: 1.08; letter-spacing: -0.035em; text-wrap: balance;
+    margin: 0;
+  }
+  h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); line-height: 1.2; margin: 0 0 0.85rem; }
+  h3 { margin: 1.25rem 0 0.45rem; font-size: 1.05rem; }
+  p { margin: 0 0 0.75rem; }
+  main { padding: 1.25rem 0 0; }
+  section, aside {
+    background: #fff; border: 1px solid #c4d2cd; border-radius: 1rem;
+    margin: 0 0 1rem; padding: clamp(1rem, 3vw, 1.75rem);
+  }
+  .scenario { border-inline-start: 0.35rem solid var(--teal); }
+  .scenario p:last-child, .teacher p:last-child { margin-bottom: 0; }
+  ol, ul { margin: 0.5rem 0 1rem; padding-inline-start: 1.5rem; }
+  li + li { margin-top: 0.25rem; }
+  fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+  legend { padding: 0; font-weight: 650; margin-bottom: 0.6rem; }
+  .choices { display: grid; gap: 0.55rem; margin-bottom: 0.9rem; }
+  .choice {
+    display: flex; align-items: first baseline; gap: 0.65rem;
+    min-height: 2.75rem; padding: 0.6rem 0.8rem;
+    border: 1px solid var(--line); border-radius: 0.5rem;
+    cursor: pointer;
+  }
+  .choice:has(input:checked) { background: #e5f2ed; border-color: var(--teal); }
+  .choice input { inline-size: 1rem; block-size: 1rem; margin: 0; flex: none; accent-color: var(--teal); }
+  button {
+    min-height: 2.75rem; border: 2px solid var(--teal); border-radius: 0.5rem;
+    padding: 0.55rem 1rem; font: inherit; font-weight: 700;
+    background: var(--teal); color: white; cursor: pointer;
+  }
+  button:hover { background: #02473f; }
+  input[type="text"] {
+    display: block; width: min(100%, 28rem); min-height: 2.75rem;
+    border: 1px solid #668077; border-radius: 0.5rem;
+    padding: 0.55rem 0.7rem; font: inherit; margin: 0.45rem 0 0.85rem;
+    color: inherit; background: white;
+  }
+  .help, footer { color: var(--quiet); }
+  .help { margin-top: 0.35rem; }
+  .feedback { margin: 0; scroll-margin: 1rem; }
+  .feedback:not(:empty) {
+    margin-top: 0.9rem; padding: 0.7rem 0.85rem;
+    border-inline-start: 0.25rem solid var(--teal); background: #eaf4ef;
+  }
+  .feedback[data-retry] { border-color: #884300; background: #fff3e2; }
+  details { margin-top: 1rem; }
+  summary { color: var(--teal); font-weight: 650; cursor: pointer; }
+  details[open] summary { margin-bottom: 0.65rem; }
+  .teacher { background: #eef4f0; border-color: #a3b9ac; }
+  footer { padding: 0.4rem 0 1.8rem; font-size: 0.925rem; }
+  code { font-size: 0.94em; overflow-wrap: anywhere; }
+  @media print {
+    body, header, main, section, aside, .teacher { background: white; color: black; }
+    header { padding: 0 0 1rem; }
+    header p { color: black; }
+    section, aside { break-inside: avoid; }
+    button, .skip { display: none; }
+    .wrap { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<a href="#lesson" class="skip">Skip to the activity</a>
+<header>
+  <div class="wrap">
+    <a href="./#samples">← Work samples</a>
+    <h1>Save it so you can find it</h1>
+    <p>A short ICT activity on choosing a folder and naming a file so you can find it again.</p>
+  </div>
+</header>
+<main id="lesson" class="wrap" tabindex="-1">
+  <section class="scenario" aria-labelledby="start-heading">
+    <h2 id="start-heading">Your task</h2>
+    <p>You made a poster about the class garden. Your teacher needs it tomorrow. Save it in a place you’ll remember, with a name that tells you what it is.</p>
+    <ol>
+      <li>Choose a folder for the poster.</li>
+      <li>Give the poster a useful name.</li>
+      <li>Tell or show someone how you’d find it tomorrow.</li>
+    </ol>
+    <p class="help">Using a keyboard? Press Tab to move. Use the arrow keys to change a choice. Press Enter on the check button.</p>
+  </section>
+
+  <section aria-labelledby="folder-heading">
+    <h2 id="folder-heading">1. Choose a folder</h2>
+    <form id="folder-form">
+      <fieldset>
+        <legend>Where would you save your class garden poster?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="folder" value="downloads" required> Downloads</label>
+          <label class="choice"><input type="radio" name="folder" value="science"> Science Projects</label>
+          <label class="choice"><input type="radio" name="folder" value="music"> Music</label>
+        </div>
+      </fieldset>
+      <button type="submit">Check my folder</button>
+      <p class="feedback" id="folder-feedback" role="status" aria-atomic="true"></p>
+    </form>
+  </section>
+
+  <section aria-labelledby="name-heading">
+    <h2 id="name-heading">2. Name your file</h2>
+    <form id="filename-form">
+      <label for="filename"><strong>Type a useful name for the class garden poster.</strong></label>
+      <p class="help" id="filename-hint">Include what it is and what it’s about. Spaces, hyphens and underscores are fine.</p>
+      <input type="text" id="filename" name="filename" aria-describedby="filename-hint" required maxlength="70" spellcheck="false" autocomplete="off">
+      <button type="submit">Check my file name</button>
+      <p class="feedback" id="filename-feedback" role="status" aria-atomic="true"></p>
+    </form>
+    <details>
+      <summary>Choose a name instead of typing</summary>
+      <form id="choice-form">
+        <fieldset>
+          <legend>Which name would help you recognise the poster tomorrow?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="title" value="untitled" required> Untitled 4</label>
+            <label class="choice"><input type="radio" name="title" value="garden"> Class Garden Poster</label>
+            <label class="choice"><input type="radio" name="title" value="file"> My File</label>
+          </div>
+        </fieldset>
+        <button type="submit">Check my choice</button>
+        <p class="feedback" id="choice-feedback" role="status" aria-atomic="true"></p>
+      </form>
+    </details>
+  </section>
+
+  <section aria-labelledby="find-heading">
+    <h2 id="find-heading">3. Find it tomorrow</h2>
+    <p>Show someone which folder you would open and which file you would choose. You can point, say the two names, or write them down.</p>
+    <p class="help">This is a practice activity. It doesn’t change files or keep a record of your answers.</p>
+  </section>
+
+  <aside class="teacher" aria-labelledby="teacher-heading">
+    <h2 id="teacher-heading">Teacher handover</h2>
+    <p><strong>Learning goal.</strong> The learner chooses a task-related folder and identifies the file by a descriptive name. Allow about 8–10 minutes.</p>
+    <h3>Model, then fade the prompt</h3>
+    <p>Model a different example first, such as saving <code>Rain Gauge Notes</code> in <strong>Science Projects</strong>. Point the learner to the numbered checklist and give them time to try. If they pause, ask “Which step are you on?” before naming a folder or file for them.</p>
+    <h3>Check the skill on a fresh example</h3>
+    <p>Ask the learner to tell, point to or type where they would save a new set of music practice notes. Check whether the destination and name still make sense. Note which steps they completed independently and which support helped. Accept meaningful file names in the learner’s preferred language when reviewing their answer.</p>
+  </aside>
+</main>
+<footer class="wrap">Abu Saeed Ansari · ICT work sample</footer>
+<script>
+  function showFeedback(id, message, isCorrect) {
+    const status = document.getElementById(id);
+    status.textContent = message;
+    status.toggleAttribute('data-retry', !isCorrect);
+  }
+
+  document.getElementById('folder-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const correct = new FormData(event.currentTarget).get('folder') === 'science';
+    showFeedback('folder-feedback', correct
+      ? 'Science Projects works. The folder name gives you a clue about what is inside.'
+      : 'Try again. Look for a folder that tells you what kind of work the poster is.', correct);
+  });
+
+  document.getElementById('filename-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const name = new FormData(event.currentTarget).get('filename').toLowerCase();
+    const words = name.split(/[^a-z]+/);
+    const correct = words.includes('garden') && words.includes('poster');
+    showFeedback('filename-feedback', correct
+      ? 'That works. The name tells you it is a poster about the garden.'
+      : 'Can you find the kind of file and its topic in your name? Add “poster” or “garden” if they are missing. If you used other words for the same idea, ask someone to check it with you.', correct);
+  });
+
+  document.getElementById('choice-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const correct = new FormData(event.currentTarget).get('title') === 'garden';
+    showFeedback('choice-feedback', correct
+      ? 'Class Garden Poster works. You can tell both the topic and the kind of file.'
+      : 'Try again. Choose a name that tells you the topic and the kind of file.', correct);
+  });
+</script>
+</body>
+</html>
