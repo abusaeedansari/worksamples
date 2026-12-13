@@ -5,17 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Abu Saeed Ansari’s portfolio of ICT teaching, classroom software and school leadership.">
 <link rel="canonical" href="https://abusaeedansari.github.io/worksamples/">
-<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/home.css?v=3">
 <title>Abu Saeed Ansari | Work Samples</title>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="wrap nav"><a href="./" class="brand">Saeed Ansari</a><nav aria-label="Main navigation"><a href="#featured">Work</a><a href="#teaching">About</a><a href="Saeed%20Ansari%20-%20Resume.pdf">Résumé ↗</a></nav></header>
+<header class="wrap nav"><a href="./" class="brand">Saeed Ansari</a><nav aria-label="Main navigation"><a href="#featured">Projects</a><a href="#samples">Teaching</a><a href="#leadership">Leadership</a><a href="Saeed%20Ansari%20-%20Resume.pdf">Résumé ↗</a></nav></header>
 <main id="main" class="wrap">
   <section class="intro" aria-labelledby="name">
-    <p class="role">Computer Science &amp; ICT Teacher</p>
+    <div class="intro-copy"><p class="role">Computer Science &amp; ICT Teacher</p>
     <h1 id="name">Hi, I’m Abu Saeed Ansari.</h1>
-    <p>I teach computing at Podar International School. When I wish a classroom tool existed, I try building it.</p>
+    <p>I teach computing at Podar International School. When I wish a classroom tool existed, I try building it.</p><a class="hero-link" href="#featured">Explore my work ↓</a></div>
+    <img class="portrait" src="assets/saeed-ansari.jpg" width="300" height="300" alt="Abu Saeed Ansari">
   </section>
   <section id="featured" aria-label="Selected projects">
     <a class="feature" href="hwflow.html">
@@ -24,15 +25,45 @@
         <div class="mock"><div class="mock-top"><span></span><span></span><span></span><b>HWFlow</b></div><div class="mock-body"><small>SPREADSHEET PRACTICE</small><strong>How would you show only the Art club?</strong><div class="choice">Sort by Club</div><div class="choice chosen"><span>✓</span> Filter by Art</div></div></div>
       </div>
     </a>
-    <div id="samples" class="pair">
-      <a href="file-organisation.html"><p class="label">Interactive lesson</p><h3>Save It So You Can Find It <span aria-hidden="true">↗</span></h3><p>Practise naming files and choosing folders.</p></a>
-      <a href="https://seat-five.vercel.app/"><p class="label">School operations</p><h3>Seating Planner <span aria-hidden="true">↗</span></h3><p>Generate a seating chart for a class or exam.</p></a>
+    <div class="project-extra">
+      <div><p class="label">School operations</p><h3>Classroom Seating Planner</h3><p>I built a tool that turns a list of names into a seating chart. Teachers can switch between classroom and exam layouts, adjust seats and export the chart.</p></div>
+      <a href="https://seat-five.vercel.app/">Try the seating planner ↗</a>
     </div>
-    <details class="resources"><summary>More teaching samples</summary><ul><li><a href="https://abusaeedansari.github.io/time4/">Set the Time</a></li><li><a href="https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view">Building Blocks of Computers</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2011.pdf">Division worksheet</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2012.pdf">Fractions worksheet</a></li></ul></details>
   </section>
-  <section class="about" id="teaching">
-    <h2>Beyond the computer lab</h2>
-    <p>I teach Grades 3–10, including CBSE IT (402). At Podar, I’ve also led exam operations and coordinated Annual Day. I write about what I’m learning on my <a href="https://saeedansari.blog/" id="blog">personal blog</a>.</p>
+
+  <section class="portfolio-section" id="samples" aria-labelledby="samples-title">
+    <p class="role">Teaching samples</p>
+    <h2 id="samples-title">See how I teach</h2>
+    <p class="section-intro">Three ways I make unfamiliar ideas easier to practise.</p>
+    <div class="lesson-grid">
+      <article class="lesson-card">
+        <div class="lesson-art folders" aria-hidden="true"><span>Science Projects</span><span>Garden-poster.pdf</span></div>
+        <div class="lesson-copy"><p class="label">Digital literacy</p><h3><a href="file-organisation.html">Save It So You Can Find It ↗</a></h3><p>Learners choose a folder and a file name, get feedback, then explain how they’d find their work again. The activity includes a teacher guide.</p></div>
+      </article>
+      <article class="lesson-card">
+        <div class="lesson-art time" aria-hidden="true"><span class="clock"></span></div>
+        <div class="lesson-copy"><p class="label">Grade 3 · Interactive practice</p><h3><a href="https://abusaeedansari.github.io/time4/">Set the Time ↗</a></h3><p>Pupils move the clock hands themselves to connect phrases like “quarter past” with what they see on an analogue clock.</p></div>
+      </article>
+      <article class="lesson-card">
+        <div class="lesson-art slides" aria-hidden="true"><span>Hardware</span><span>Software</span></div>
+        <div class="lesson-copy"><p class="label">Grade 1 · Visual slides</p><h3><a href="https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view">Building Blocks of Computers ↗</a></h3><p>A visual introduction to the parts of a computer and the programs students use on it.</p></div>
+      </article>
+    </div>
+    <details class="resources"><summary>More lessons and worksheets</summary><ul><li><a href="https://www.canva.com/design/DAGJnIRDdPE/E9mLCV8bDcYhUBmmENGrXA/view">Introduction to Windows</a></li><li><a href="https://abusaeedansari.github.io/multiplication/">Multiplication practice</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2011.pdf">Division worksheet</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2012.pdf">Fractions worksheet</a></li></ul></details>
+  </section>
+
+  <section class="portfolio-section" id="leadership" aria-labelledby="leadership-title">
+    <p class="role">Podar International School</p>
+    <h2 id="leadership-title">Beyond the computer lab</h2>
+    <div class="leadership-grid">
+      <article><p class="label">Exam Department Lead · 2026–27</p><h3>Making exam day easier to run</h3><p>I coordinated seating, invigilation, schedules and student accommodations across Grades 3–10. Staff could refer to block-wise charts to see where they were assigned and which timetable applied.</p></article>
+      <article><p class="label">Event Coordinator · 2025–26</p><h3>From rehearsals to Annual Day</h3><p>I coordinated rehearsals, venue logistics and parent communication, alongside managing the event schedule.</p></article>
+    </div>
+  </section>
+
+  <section class="about portfolio-section" id="teaching">
+    <div><p class="role">About me</p><h2>Teaching, building and learning</h2><p>I teach Computer Studies across Grades 3–10, including CBSE IT (402). I hold a B.Sc. in Computer Science and a B.Ed. from the University of Mumbai.</p></div>
+    <div><p>I write about what I’m learning and building on my personal blog.</p><a href="https://saeedansari.blog/" id="blog">Read the blog ↗</a></div>
   </section>
 </main>
 <footer class="wrap footer" id="contact"><a href="mailto:hi.abusaeed@gmail.com">Email me</a><a href="https://www.linkedin.com/in/hi-saeed/">LinkedIn ↗</a><a id="resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé PDF ↗</a></footer>
