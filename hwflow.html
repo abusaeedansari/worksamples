@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Work samples from Abu Saeed Ansari, a computer science and ICT teacher. Explore HWFlow, classroom activities and school operations projects.">
+  <meta name="theme-color" content="#f8faf9">
+  <meta property="og:title" content="Abu Saeed Ansari | ICT Teaching &amp; Educational Technology">
+  <meta property="og:description" content="Explore HWFlow, classroom resources and school leadership work by Abu Saeed Ansari.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abusaeedansari.github.io/worksamples/">
+  <link rel="canonical" href="https://abusaeedansari.github.io/worksamples/hwflow.html">
+  <link rel="stylesheet" href="assets/portfolio.css?v=20261213">
+  <script src="assets/quiz.js?v=20261213" defer></script>
+  <title>Homework Flow | Abu Saeed Ansari</title>
+</head>
+<body><header class="site-header"><div class="wrap header-row"><a href="./#featured">← Work samples</a></div></header><main style="padding-top: 2.5rem">    <section class="section wrap" id="featured" aria-labelledby="hwflow">
+      <p class="kicker ruled">Featured project</p>
+      <div class="feature">
+        <div class="feature-copy">
+          <h2 id="hwflow">Homework Flow <span class="aka">(HWFlow)</span></h2>
+          <p class="feature-intro">One quiz for homework, classroom practice and live challenges.</p>
+          <p>I built HWFlow so students can see why an answer is wrong and where to review it. Teachers can see which questions the class struggled with and decide what to reteach.</p>
+          <dl class="metrics">
+            <div><dt>Quizzes created</dt><dd>270</dd></div>
+            <div><dt>Total submissions</dt><dd>3,242</dd></div>
+            <div><dt>Live challenge submissions</dt><dd>1,475</dd></div>
+          </dl>
+          <p class="note">HWFlow dashboard, 10 Dec 2026. The total counts submissions across all three modes.</p>
+          <details class="build">
+            <summary>How I built HWFlow</summary>
+            <p>A teacher’s prompt and a textbook chapter in Markdown guide the workflow. One AI agent drafts questions and another checks the answer key against the source before the quiz is published. The app supports image questions and answer choices, automated scoring and a teacher dashboard.</p>
+            <p class="note">TypeScript · Next.js · Cloudflare Workers</p>
+          </details>
+          <a class="text-link" href="https://hwflow-rho.vercel.app/">Open the live platform <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <section class="demo" aria-labelledby="quiz-title">
+          <div class="demo-heading">
+            <span>HWFlow · Sample quiz</span>
+            <span>Grade 7 ICT</span>
+          </div>
+          <div class="demo-body">
+            <h3 id="quiz-title">Working with spreadsheets</h3>
+            <p>Which action shows only rows where the club is <strong>Art</strong>?</p>
+            <form id="sample-quiz" hidden>
+              <fieldset>
+                <legend class="visually-hidden">Choose one answer</legend>
+                <label><input type="radio" name="answer" value="sort" required> Sort the table by Club</label>
+                <label><input type="radio" name="answer" value="filter"> Filter Club to show Art</label>
+                <label><input type="radio" name="answer" value="hide"> Hide the Club column</label>
+              </fieldset>
+              <button class="button primary" type="submit">Check answer</button>
+              <p id="quiz-feedback" role="status" class="feedback" hidden></p>
+            </form>
+            <noscript><p>Filter the Club column to show Art. Sorting changes row order, while filtering controls which rows you see.</p></noscript>
+            <details class="source-note" id="revision-note">
+              <summary>Read the sample revision note</summary>
+              <p>Sorting changes the order of rows. Filtering shows rows that match a condition. Filtering for Art keeps the rows for Members 1 and 3 visible.</p>
+              <table>
+                <caption>Example data</caption>
+                <thead><tr><th scope="col">Member</th><th scope="col">Club</th></tr></thead>
+                <tbody><tr><td>Member 1</td><td>Art</td></tr><tr><td>Member 2</td><td>Music</td></tr><tr><td>Member 3</td><td>Art</td></tr></tbody>
+              </table>
+            </details>
+          </div>
+        </section>
+      </div>
+    </section>
+
+</main></body></html>

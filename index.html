@@ -1,162 +1,40 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Work samples from Abu Saeed Ansari, a computer science and ICT teacher. Explore HWFlow, classroom activities and school operations projects.">
-  <meta name="theme-color" content="#f8faf9">
-  <meta property="og:title" content="Abu Saeed Ansari | ICT Teaching &amp; Educational Technology">
-  <meta property="og:description" content="Explore HWFlow, classroom resources and school leadership work by Abu Saeed Ansari.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://abusaeedansari.github.io/worksamples/">
-  <link rel="canonical" href="https://abusaeedansari.github.io/worksamples/">
-  <link rel="stylesheet" href="assets/portfolio.css?v=20261213">
-  <script src="assets/quiz.js?v=20261213" defer></script>
-  <title>Abu Saeed Ansari | ICT Teaching &amp; Educational Technology</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Abu Saeed Ansari’s portfolio of ICT teaching, classroom software and school leadership.">
+<link rel="canonical" href="https://abusaeedansari.github.io/worksamples/">
+<link rel="stylesheet" href="assets/home.css">
+<title>Abu Saeed Ansari | Work Samples</title>
 </head>
-<body id="top">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-row">
-      <a class="wordmark" href="#top"><span class="monogram" aria-hidden="true">SA</span> Saeed Ansari</a>
-      <nav aria-label="Main navigation">
-        <a href="#featured">Projects</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#samples">Resources</a>
-        <a class="nav-resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
-      </nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap nav"><a href="./" class="brand">Saeed Ansari</a><nav aria-label="Main navigation"><a href="#featured">Work</a><a href="#teaching">About</a><a href="Saeed%20Ansari%20-%20Resume.pdf">Résumé ↗</a></nav></header>
+<main id="main" class="wrap">
+  <section class="intro" aria-labelledby="name">
+    <p class="role">Computer Science &amp; ICT Teacher</p>
+    <h1 id="name">Hi, I’m Abu Saeed Ansari.</h1>
+    <p>I teach computing at Podar International School. When I wish a classroom tool existed, I try building it.</p>
+  </section>
+  <section id="featured" aria-label="Selected projects">
+    <a class="feature" href="hwflow.html">
+      <div class="feature-text"><p class="label">Featured project</p><h2>Homework Flow</h2><p>I built one quiz platform for homework, classroom practice and live challenges.</p><span class="cta">Try a sample quiz <span aria-hidden="true">↗</span></span></div>
+      <div class="scene" aria-hidden="true">
+        <div class="mock"><div class="mock-top"><span></span><span></span><span></span><b>HWFlow</b></div><div class="mock-body"><small>SPREADSHEET PRACTICE</small><strong>How would you show only the Art club?</strong><div class="choice">Sort by Club</div><div class="choice chosen"><span>✓</span> Filter by Art</div></div></div>
+      </div>
+    </a>
+    <div id="samples" class="pair">
+      <a href="file-organisation.html"><p class="label">Interactive lesson</p><h3>Save It So You Can Find It <span aria-hidden="true">↗</span></h3><p>Practise naming files and choosing folders.</p></a>
+      <a href="https://seat-five.vercel.app/"><p class="label">School operations</p><h3>Seating Planner <span aria-hidden="true">↗</span></h3><p>Generate a seating chart for a class or exam.</p></a>
     </div>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="intro">
-      <div>
-        <p class="kicker">Teaching portfolio</p>
-        <h1 id="intro">Abu Saeed Ansari</h1>
-        <p class="role">Computer Science &amp; ICT Teacher</p>
-        <p class="intro">I teach computing at Podar International School and build tools for work I do every week, from creating quizzes and finding learning gaps to planning school exams.</p>
-        <div class="actions">
-          <a class="button primary" href="#featured">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="button" href="Saeed%20Ansari%20-%20Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <aside class="profile" aria-label="Profile">
-        <p class="kicker">Current school</p>
-        <p><strong>Podar International School</strong><br>Bhiwandi, Maharashtra, India</p>
-        <p class="profile-credentials">B.Ed. · B.Sc. Computer Science</p>
-      </aside>
-    </section>
-
-    <section class="section wrap" id="featured" aria-labelledby="hwflow">
-      <p class="kicker ruled">Featured project</p>
-      <div class="feature">
-        <div class="feature-copy">
-          <h2 id="hwflow">Homework Flow <span class="aka">(HWFlow)</span></h2>
-          <p class="feature-intro">One quiz for homework, classroom practice and live challenges.</p>
-          <p>I built HWFlow so students can see why an answer is wrong and where to review it. Teachers can see which questions the class struggled with and decide what to reteach.</p>
-          <dl class="metrics">
-            <div><dt>Quizzes created</dt><dd>270</dd></div>
-            <div><dt>Total submissions</dt><dd>3,242</dd></div>
-            <div><dt>Live challenge submissions</dt><dd>1,475</dd></div>
-          </dl>
-          <p class="note">HWFlow dashboard, 10 Dec 2026. The total counts submissions across all three modes.</p>
-          <details class="build">
-            <summary>How I built HWFlow</summary>
-            <p>A teacher’s prompt and a textbook chapter in Markdown guide the workflow. One AI agent drafts questions and another checks the answer key against the source before the quiz is published. The app supports image questions and answer choices, automated scoring and a teacher dashboard.</p>
-            <p class="note">TypeScript · Next.js · Cloudflare Workers</p>
-          </details>
-          <a class="text-link" href="https://hwflow-rho.vercel.app/">Open the live platform <span aria-hidden="true">↗</span></a>
-        </div>
-
-        <section class="demo" aria-labelledby="quiz-title">
-          <div class="demo-heading">
-            <span>HWFlow · Sample quiz</span>
-            <span>Grade 7 ICT</span>
-          </div>
-          <div class="demo-body">
-            <h3 id="quiz-title">Working with spreadsheets</h3>
-            <p>Which action shows only rows where the club is <strong>Art</strong>?</p>
-            <form id="sample-quiz" hidden>
-              <fieldset>
-                <legend class="visually-hidden">Choose one answer</legend>
-                <label><input type="radio" name="answer" value="sort" required> Sort the table by Club</label>
-                <label><input type="radio" name="answer" value="filter"> Filter Club to show Art</label>
-                <label><input type="radio" name="answer" value="hide"> Hide the Club column</label>
-              </fieldset>
-              <button class="button primary" type="submit">Check answer</button>
-              <p id="quiz-feedback" role="status" class="feedback" hidden></p>
-            </form>
-            <noscript><p>Filter the Club column to show Art. Sorting changes row order, while filtering controls which rows you see.</p></noscript>
-            <details class="source-note" id="revision-note">
-              <summary>Read the sample revision note</summary>
-              <p>Sorting changes the order of rows. Filtering shows rows that match a condition. Filtering for Art keeps the rows for Members 1 and 3 visible.</p>
-              <table>
-                <caption>Example data</caption>
-                <thead><tr><th scope="col">Member</th><th scope="col">Club</th></tr></thead>
-                <tbody><tr><td>Member 1</td><td>Art</td></tr><tr><td>Member 2</td><td>Music</td></tr><tr><td>Member 3</td><td>Art</td></tr></tbody>
-              </table>
-            </details>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <section class="section wrap" id="samples" aria-labelledby="samples-title">
-      <p class="kicker ruled">Selected work</p>
-      <h2 id="samples-title">From the classroom</h2>
-      <div class="sample-grid">
-        <article><p class="kicker">Interactive ICT lesson</p><h3>Save It So You Can Find It</h3><p>A short activity on naming files and choosing folders. Includes feedback and a teacher guide.</p><a class="text-link" href="file-organisation.html">Try the lesson →</a></article>
-        <article><p class="kicker">School operations</p><h3>Seating Planner</h3><p>A web tool to generate seating plans for exams and regular lessons.</p><a class="text-link" href="https://seat-five.vercel.app/">Open the planner ↗</a></article>
-        <article id="presentations"><p class="kicker">ICT lesson</p><h3>Building Blocks of Computers</h3><p>Visual slides introduce young learners to computer hardware and software.</p><a class="text-link" href="https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view">View the presentation ↗</a></article>
-      </div>
-      <details class="archive">
-        <summary>More classroom resources</summary>
-        <ul class="resource-list">
-          <li><a href="https://www.canva.com/design/DAGJnIRDdPE/E9mLCV8bDcYhUBmmENGrXA/view">Introduction to Windows</a></li>
-          <li><a href="worksheets/Grade%203%20Math%20Worksheet%2011.pdf">Division worksheet (PDF)</a></li>
-          <li><a href="worksheets/Grade%203%20Math%20Worksheet%2012.pdf">Fractions worksheet (PDF)</a></li>
-          <li id="activity-preview"><a href="https://abusaeedansari.github.io/time4/">Set the Time · Grade 3</a></li>
-          <li><a href="https://abusaeedansari.github.io/multiplication/">Multiplication practice</a></li>
-        </ul>
-      </details>
-    </section>
-
-    <section class="section wrap" id="teaching" aria-labelledby="teaching-title">
-      <p class="kicker ruled">Experience</p>
-      <div class="experience">
-        <div>
-          <h2 id="teaching-title">Teaching &amp; school leadership</h2>
-          <p class="school">Podar International School</p>
-          <p class="note">Bhiwandi · April 2024–Present</p>
-        </div>
-        <dl class="roles">
-          <div><dt>Computer Teacher</dt><dd>Teach Computer Studies across Grades 3–10, including CBSE Information Technology (402) in Grades 9–10.</dd></div>
-          <div><dt>Exam Department Lead <span>2026–27</span></dt><dd>Managed exam schedules, seating, invigilation assignments and student accommodations across Grades 3–10.</dd></div>
-          <div><dt>Event Coordinator <span>2025–26</span></dt><dd>Led Annual Day planning, rehearsal schedules, venue logistics and parent communication.</dd></div>
-        </dl>
-      </div>
-      <details class="archive" id="certifications">
-        <summary>Education &amp; professional development</summary>
-        <p>B.Ed. and B.Sc. in Computer Science, University of Mumbai. Completed 30 hours of CBSE training in experiential learning, skill education and gender sensitivity in academic year 2026–27.</p>
-        <ul class="resource-list">
-          <li><a href="https://coursera.org/share/5e004f59d45b800b24547eb103b06984">Python for Everybody · University of Michigan</a></li>
-          <li><a href="https://coursera.org/share/08b8e6e241e00645b51b92e31bcd01fa">Introduction to Statistics · Stanford University</a></li>
-          <li><a href="https://coursera.org/share/bf07d3dd6446ad2c7f14a9e625468fa2">What Is Data Science? · IBM</a></li>
-        </ul>
-      </details>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact-inner">
-        <div><p class="kicker">Contact</p><h2 id="contact-title">Let’s talk.</h2><p>Open to opportunities in ICT teaching and educational technology.</p></div>
-        <div class="contact-links">
-          <a href="mailto:hi.abusaeed@gmail.com">hi.abusaeed@gmail.com</a>
-          <a href="https://www.linkedin.com/in/hi-saeed/">LinkedIn ↗</a>
-          <a id="blog" href="https://saeedansari.blog/">Personal blog ↗</a>
-          <a id="resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé (PDF) ↗</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap footer"><span>Abu Saeed Ansari</span><a href="#top">Back to top ↑</a></footer>
+    <details class="resources"><summary>More teaching samples</summary><ul><li><a href="https://abusaeedansari.github.io/time4/">Set the Time</a></li><li><a href="https://www.canva.com/design/DAGZFfzREI4/otA4tUKwMaqbyToUUub6-g/view">Building Blocks of Computers</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2011.pdf">Division worksheet</a></li><li><a href="worksheets/Grade%203%20Math%20Worksheet%2012.pdf">Fractions worksheet</a></li></ul></details>
+  </section>
+  <section class="about" id="teaching">
+    <h2>Beyond the computer lab</h2>
+    <p>I teach Grades 3–10, including CBSE IT (402). At Podar, I’ve also led exam operations and coordinated Annual Day. I write about what I’m learning on my <a href="https://saeedansari.blog/" id="blog">personal blog</a>.</p>
+  </section>
+</main>
+<footer class="wrap footer" id="contact"><a href="mailto:hi.abusaeed@gmail.com">Email me</a><a href="https://www.linkedin.com/in/hi-saeed/">LinkedIn ↗</a><a id="resume" href="Saeed%20Ansari%20-%20Resume.pdf">Résumé PDF ↗</a></footer>
 </body>
 </html>
