@@ -53,7 +53,7 @@ h3 span{color:var(--teal);font-size:.8em}
 .hero-link{display:inline-block;margin-top:1rem;font-size:.9rem;font-weight:600}
 .portrait{width:clamp(115px,18vw,170px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;outline:1px solid #bdd6ce;outline-offset:7px;margin-right:9px}
 .project-extra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:center;padding:1.35rem .15rem;border-bottom:1px solid var(--line)}
-.project-extra p:not(.label),.section-intro,.leadership-grid article>p:last-child{color:var(--muted);max-width:62ch}
+.project-extra p:not(.label),.section-intro{color:var(--muted);max-width:62ch}
 .project-extra>a{font-size:.9rem}
 .portfolio-section{padding-top:clamp(2.5rem,6vw,4.25rem)}
 .lesson-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:1.25rem}
@@ -71,9 +71,18 @@ h3 span{color:var(--teal);font-size:.8em}
 .clock::before,.clock::after{content:"";position:absolute;left:50%;top:50%;width:2px;background:#355f6f;transform-origin:top;border-radius:2px}
 .clock::before{height:19px;transform:rotate(180deg)}
 .clock::after{height:13px;transform:rotate(304deg)}
-.leadership-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.15rem}
-.leadership-grid article{padding:1rem 1.1rem;border-left:2px solid #b3d4cb;background:#f0f6f2}
 .about{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:1.25rem;padding-top:1.45rem}
 .about a{display:inline-block;margin-top:.35rem}
 @media(max-width:700px){.lesson-grid{grid-template-columns:1fr}.lesson-card{display:grid;grid-template-columns:110px minmax(0,1fr)}.lesson-art{height:100%;min-height:90px;flex-direction:column}}
-@media(max-width:580px){.intro{gap:1.1rem;grid-template-columns:minmax(0,1fr)}.portrait{grid-row:1;width:96px;margin-left:7px}.project-extra,.leadership-grid,.about{grid-template-columns:1fr}}
+@media(max-width:580px){.intro{gap:1.1rem;grid-template-columns:minmax(0,1fr)}.portrait{grid-row:1;width:96px;margin-left:7px}.project-extra,.about{grid-template-columns:1fr}}
+
+html{scroll-padding-top:90px}
+.sticky-header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.sticky-header .nav{border-bottom:0}
+.skip{z-index:11}
+.leadership-roles{margin-top:1rem;border-top:1px solid var(--line)}
+.leadership-roles article{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.leadership-roles h3{margin:0 0 .25rem}
+.role-year{color:var(--teal);font-size:.85rem;font-weight:650;padding-top:.18rem}
+.leadership-roles article div p{color:var(--muted);max-width:62ch}
+@media(max-width:580px){html{scroll-padding-top:110px}.sticky-header .nav{padding-block:.65rem}.leadership-roles article{grid-template-columns:1fr;gap:.25rem}}
